@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movilidad Segura en MOTOS - CBTIS 63</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- BARRA SUPERIOR -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="logoc.png" alt="Logo CASCORE">
+            <h1>EQUIPO 1:CASCORE</h1>
+        </div>
+
+        <!-- BOTÓN MENÚ + DESPLEGABLE -->
+        <div class="menu-dropdown">
+            <button class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i> MENÚ
+            </button>
+
+            <nav class="nav-menu oculto">
+                <button onclick="mostrar('inicio'); toggleMenu()">Inicio</button>
+                <button onclick="mostrar('entrevistas'); toggleMenu()">Entrevistas</button>
+                <button onclick="mostrar('noticias'); toggleMenu()">Noticias</button>
+                <button onclick="mostrar('multas'); toggleMenu()">Multas</button>
+                <button onclick="mostrar('transversalidad'); toggleMenu()">Transversalidad</button>
+                <button onclick="mostrar('juego'); toggleMenu()">Juego</button>
+                <button onclick="mostrar('graficas'); toggleMenu()">Gráficas</button>
+                <button onclick="mostrar('basedatos'); toggleMenu()">Base de Datos</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO CON VIDEO - Solo sale al inicio -->
+    <section class="hero">
+        <video autoplay muted loop class="video-fondo">
+            <source src="fondo.mp4" type="video/mp4">
+            Tu navegador no soporta video.
+        </video>
+
+        <div class="contenido-hero">
+            <h1 class="titulo-cascore">CASCORE</h1>
+            <h2 class="subtitulo-pec">'PEC'</h2>
+            <p>Bienvenido a tu página de confianza sobre seguridad vial en moto</p>
+            <button onclick="entrarPagina()" class="btn-empezar">EMPEZAR</button>
+        </div>
+    </section>
+
+    <!-- INICIO -->
+    <section id="inicio" class="seccion oculto">
+        <h1>PAEC: Movilidad segura a los problemas por el mal uso de motocicleta en la comunidad</h1>
+        <h2>HUATABAMPO, SONORA, MÉXICO</h2>
+        <p>Problemas viales por el mal uso de motocicletas en nuestra comunidad</p>
+    </section>
+
+    <!-- ENTREVISTAS -->
+    <section id="entrevistas" class="seccion oculto">
+        <h2>🎤 Entrevistas</h2>
+
+        <div class="video-item">
+            <h3>Entrevista 1: Testimonio de estudiante</h3>
+            <video controls width="80%">
+                <source src="estudiante.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+        </div>
+
+        <div class="video-item">
+            <h3>Entrevista 2: Profesor de CBTIS63</h3>
+            <video controls width="80%">
+                <source src="profeentrevista.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+        </div>
+
+        <div class="video-item">
+            <h3>Entrevista 3: Oficial de tránsito explica las multas</h3>
+            <video controls width="80%">
+                <source src="poli.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+        </div>
+    </section>
+
+    <!-- NOTICIAS ESTILO FEED FACEBOOK -->
+    <section id="noticias" class="seccion oculto">
+        <h2>📰 Noticias de Huatabampo y la Región</h2>
+        <p class="intro-trans">Casos reales que pasan en nuestra comunidad por el mal uso de la moto</p>
+
+        <div class="noticias-feed">
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia rojo">HUATABAMPO</span>
+                    <span class="fecha-post">Abril 2026</span>
+                </div>
+                <img src="noticia1.png" alt="Operativo Semana Santa">
+                <div class="noticia-body">
+                    <h3>Operativo Semana Santa 2026</h3>
+                    <p>Se acabó la tolerancia para el descontrol en dos ruedas. Autoridades aplicarán mano dura contra motociclistas que hagan "stunt" o maniobras peligrosas en vialidades y playas.</p>
+                    <a href="https://www.facebook.com/share/p/1B2QXiPaD6/" target="_blank" class="btn-noticia">
+                        <i class="fab fa-facebook"></i> Ver en Facebook
+                    </a>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia negro">VÍCAM</span>
+                    <span class="fecha-post">Abril 2026</span>
+                </div>
+                <img src="noticia2.png" alt="Accidente Vícam">
+                <div class="noticia-body">
+                    <h3>Trágico accidente deja 3 muertos</h3>
+                    <p>Una motocicleta con 3 personas fue embestida por un tráiler frente a Taquería El Chipilón. Las víctimas son originarias de Las Guásimas y Casas Blancas.</p>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia rojo">HUATABAMPO</span>
+                    <span class="fecha-post">7 Abril 2026</span>
+                </div>
+                <img src="noticia3.png" alt="Bache La Línea">
+                <div class="noticia-body">
+                    <h3>Accidente por bache en La Línea</h3>
+                    <p>Hombre y mujer lesionados tras caer de moto en la carretera La Línea-Huatabampo, a la altura de la capilla de San Judas. Conductores denuncian mal estado del asfalto.</p>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia amarillo">ETCHOJOA</span>
+                    <span class="fecha-post">Abril 2026</span>
+                </div>
+                <img src="noticia4.png" alt="Menor Etchojoa">
+                <div class="noticia-body">
+                    <h3>Menor accidentado en moto</h3>
+                    <p>Se reporta accidente de moto en Etchojoa. Viajaba un menor que sí portaba casco. Ocurrió a las 7:40 PM. El casco le salvó la vida.</p>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia rojo">HUATABAMPO</span>
+                    <span class="fecha-post">Abril 2026</span>
+                </div>
+                <img src="noticia5.png" alt="Joven sin casco">
+                <div class="noticia-body">
+                    <h3>El joven más intrépido de la región</h3>
+                    <p>Hace caballitos, repara su moto en carretera y saca chispas... todo sin casco ni protección. Una escena que parece película pero es la vida real y el peligro es real.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- MULTAS -->
+    <section id="multas" class="seccion oculto">
+        <h2>🚔 Multas más comunes</h2>
+        <p class="intro-trans">Infracciones que más se cometen en Huatabampo y sus consecuencias</p>
+
+        <div class="noticias-feed">
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia rojo">MULTA GRAVE</span>
+                    <span class="fecha-post">$1,500 MXN</span>
+                </div>
+                <img src="sin casco.jpeg" alt="No usar casco">
+                <div class="noticia-body">
+                    <h3>No usar casco</h3>
+                    <p>Obligatorio para conductor y pasajero. Es la principal causa de muerte en accidentes de moto. El casco reduce 40% el riesgo de muerte y 70% de lesiones graves.</p>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia rojo">MULTA GRAVE</span>
+                    <span class="fecha-post">$2,000 MXN</span>
+                </div>
+                <img src="sobrecupo.jpeg" alt="Sobre cupo">
+                <div class="noticia-body">
+                    <h3>Sobre cupo en la moto</h3>
+                    <p>Solo pueden ir 2 personas máximo. Llevar niños pequeños o 3+ personas desestabiliza la moto y aumenta el riesgo de caída en 80%.</p>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia negro">MULTA MEDIA</span>
+                    <span class="fecha-post">$1,200 MXN</span>
+                </div>
+                <img src="excesodevelocidad.jpeg" alt="Exceso de velocidad">
+                <div class="noticia-body">
+                    <h3>Exceso de velocidad</h3>
+                    <p>El límite en ciudad es 40 km/h. A 60 km/h la distancia de frenado se duplica y un choque es mortal. En Huatabampo es la 2da causa de accidentes.</p>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia amarillo">MULTA ADMINISTRATIVA</span>
+                    <span class="fecha-post">$800 MXN</span>
+                </div>
+                <img src="licencia.jpeg" alt="Sin licencia">
+                <div class="noticia-body">
+                    <h3>No traer licencia</h3>
+                    <p>Debes portar licencia tipo "A" vigente. Si te paran sin ella, además de la multa te retienen la moto hasta que pagues y presentes un conductor con licencia.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- TRANSVERSALIDAD ESTILO FEED -->
+    <section id="transversalidad" class="seccion oculto">
+        <h2>📚 Transversalidad</h2>
+        <p class="intro-trans">Este proyecto se relaciona con varias materias del CBTIS 63:</p>
+
+        <div class="noticias-feed">
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia amarillo">BD No Relacionales</span>
+                    <span class="fecha-post">CBTIS 63</span>
+                </div>
+                <img src="base de datos.jpeg" alt="">
+                <div class="noticia-body">
+                    <h3>Bases de datos no relacionales</h3>
+                    <p>El uso de una base de datos NoSQL permite registrar y analizar información variada de accidentes en motocicleta, como fotos, ubicaciones y reportes. Su flexibilidad ayuda a identificar patrones, causas y zonas de riesgo de forma más ágil, contribuyendo a la prevención y mejora de la seguridad vial mediante tecnología.</p>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia rojo">CONCIENCIA HISTORICA</span>
+                    <span class="fecha-post">CBTIS 63</span>
+                </div>
+                <img src="grafico linea del tiempo academico beis.png" alt="linea del tiempo">
+                <div class="noticia-body">
+                    <h3>Conciencia Historica</h3>
+                    <p>Concientizar cómo la protección del motociclista ha cambiado a través de los años. Entender que las normas de seguridad y el uso del casco actual son resultado de un proceso histórico de aprendizaje para preservar la vida.</p>
+                </div>
+            </article>
+
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia negro">INGLES</span>
+                    <span class="fecha-post">CBTIS 63</span>
+                </div>
+                <img src="señalamiento Bilingue.jpg" alt="señalamiento">
+                <div class="noticia-body">
+                    <h3>Ingles</h3>
+                    <p>Reinterpretar la información sobre seguridad vial y uso del casco al idioma inglés para ampliar su cobertura. El objetivo es que los señalamientos, anuncios y campañas de prevención sean comprendidos por visitantes y turistas extranjeros, promoviendo una cultura de seguridad vial sin barreras de idioma.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- GRÁFICAS ESTILO FEED FACEBOOK - SOLO IMÁGENES -->
+    <section id="graficas" class="seccion oculto">
+        <h2>📊 Gráficas de Seguridad Vial</h2>
+        <p class="intro-trans">Datos y estadísticas sobre accidentes de motocicleta en la región</p>
+
+        <div class="noticias-feed">
+            
+            <article class="noticia-post">
+                <img src="grafica1.jpeg" alt="Accidentes por mes">
+            </article>
+
+            <article class="noticia-post">
+                <img src="grafica2.jpeg" alt="Uso de casco">
+            </article>
+
+            <article class="noticia-post">
+                <img src="grafica3.jpeg" alt="Edad de accidentados">
+            </article>
+
+            <article class="noticia-post">
+                <img src="grafica4.jpeg" alt="Causas de accidentes">
+            </article>
+
+            <article class="noticia-post">
+                <img src="grafica5.jpeg" alt="Comparativa anual">
+            </article>
+
+        </div>
+    </section>
+
+    <!-- BASE DE DATOS -->
+    <section id="basedatos" class="seccion oculto">
+        <h2> Base de Datos</h2>
+        <p class="intro-trans">Consulta el documento con la base de datos de accidentes registrados</p>
+
+        <div class="noticias-feed">
+            <article class="noticia-post">
+                <div class="noticia-header">
+                    <span class="tag-noticia amarillo">Google Sheets</span>
+                    <span class="fecha-post">Actualizado en tiempo real</span>
+                </div>
+                <div class="noticia-body">
+                    <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSSfTg7tpsq_nzDTWX9Onm2LfXTo2wbs0_j-8eyCyuqkBmLWp79wdKuGPNkZI4E2iQUSZ6d8WJn8FlF/pubhtml" 
+                            width="100%" 
+                            height="600" 
+                            style="border:none;">
+                    </iframe>
+                    <a href="https://docs.google.com/spreadsheets/d/1pcfBWXgN5cNqRrW11JSkNYLx5qX1y96eW71UM4yiKr4/edit?usp=sharing" 
+                       target="_blank" 
+                       class="btn-noticia">
+                        <i class="fas fa-external-link-alt"></i> Agregar Registro
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- JUEGO -->
+    <section id="juego" class="seccion oculto">
+        <h2>🎮 Juego: ¿Qué harías?</h2>
+
+        <div class="quiz-container">
+            <div class="quiz-header">
+                <span id="contador">Pregunta 1 de 5</span>
+                <span id="puntaje">Puntos: 0</span>
+            </div>
+
+            <p id="pregunta">¿Te subirías a una moto sin casco?</p>
+
+            <div class="opciones">
+                <button class="btn-opcion" onclick="responder(true)">Sí</button>
+                <button class="btn-opcion" onclick="responder(false)">No</button>
+            </div>
+
+            <h3 id="resultadoJuego"></h3>
+            <button id="btnSiguiente" class="oculto" onclick="siguientePregunta()">Siguiente pregunta</button>
+            <button id="btnReiniciar" class="oculto" onclick="reiniciarQuiz()">Jugar de nuevo</button>
+        </div>
+    </section>
+
+    <!-- ENCUESTA -->
+    <section class="encuestas" id="encuestas">
+        <div class="container">
+            <h2>Participa en nuestras encuestas</h2>
+            <p>Tu opinión nos ayuda a mejorar la escuela. Tardas 1 minuto.</p>
+
+            <div class="botones-encuesta">
+                <a href="https://forms.gle/13saK4TdrGxyGrHr6" target="_blank" class="btn-encuesta">
+                    <i class="fas fa-clipboard-list"></i> Responder Encuesta
+                </a>
+
+                <a href="https://www.instagram.com/cascore_63?igsh=dTFieXhsN2R4MHV2" target="_blank" class="btn-instagram">
+                    <img src="ig.jpeg" alt="Síguenos en Instagram">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p><strong>CBTIS 63 - Huatabampo, Sonora</strong></p>
+        <img src="logo.png" alt="Logo CBTIS 63" class="logo-footer">
+    </footer>
+
+</body>
+</html>
